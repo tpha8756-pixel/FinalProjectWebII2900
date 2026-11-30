@@ -1,0 +1,9 @@
+project-folder
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── DCHall.jpg
+    ├── GameOver.jpg
+    ├── Motivation.jpg
+    └── Congrats.jpg
