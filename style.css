@@ -1,0 +1,155 @@
+        /* Main page layout, a full screen background image, and default font */
+		body {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			height: 100vh;
+			margin: 0;
+			background-color: rgb(206, 201, 201);
+			background-image: url("images/DCHall.jpg");
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			font-family: 'Balsamiq Sans', sans-serif;
+		}
+        
+		/* Shared translucent aqua container styling for heading, controls, and a level box */
+		h1,
+		#controls,
+		#level {
+			background: rgba(2, 255, 213, 0.7);
+			color: #3498db;
+			padding: 7px 14px;
+			border-radius: 9px;
+		}
+
+		/* Vertical spacing around the Strict Mode control box */
+		#controls {
+			margin: 20px 0;
+		}
+
+		/* Space between the Strict Mode checkbox and adjacent elements */
+		#strict-mode {
+			margin-right: 20px;
+		}
+
+		/* Two-column grid layout for the seven Simon game buttons */
+		#simon-board {
+			display: grid;
+			grid-template-columns: repeat(3, 88fr);
+			gap: 12px;
+			max-width: 300px;
+			text-align: center;
+			margin-bottom: 14px;
+		}
+
+		/* Base size, typography, colors, and hover transition for each of the Simon buttons */
+		.simon-btn {
+			width: 100px;
+			height: 100px;
+			border: none;
+			outline: none;
+			cursor: pointer;
+			font-size: 18px;
+			font-weight: bold;
+			background-color: #3498db;
+			color: #fff;
+			transition: background-color 0.3s;
+		}
+
+		/* Dimmed appearance and blocked cursor when Simon buttons are disabled */
+		.simon-btn:disabled {
+			opacity: 0.75;
+			cursor: not-allowed;
+		}
+
+		/* Top-left button (Community) base color */
+		.top-left {
+			grid-column: 1;
+			grid-row: 1;
+			background-color: rgb(0, 34, 255);
+		color: #0f172a;
+		}
+
+		/* Top-right button (Service) base color */
+		.top-right {
+			grid-column: 3;
+			grid-row: 1;
+			background-color: rgb(255, 255, 255);
+      color: #000000;
+		}
+
+		/* Middle-left button for (Study) base color */
+    .middle-left {
+		    grid-column: 1;
+			grid-row: 2;
+			background-color: rgb(247, 0, 255);
+      color: #000000;
+		}
+	/* Middle-left button for (Mack the Knight) base color */
+	.middle-center {
+		    grid-column: 2;
+			grid-row: 2;
+			background-color: rgb(4, 255, 0);
+      color: #000000;
+		}
+
+		/* Middle-right button for (Spiritually) base color */
+    .middle-right {
+		    grid-column: 3;
+			grid-row: 2;
+			background-color: rgb(0, 255, 234);
+		color: #000000;
+		}
+
+		/* Bottom-left button for (Doce Me) base background color */
+		.bottom-left {
+			grid-column: 1;
+			grid-row: 3;
+			background-color: rgb(0, 0, 0);
+		}
+
+		/* Bottom-right button for (veritatem) base color */
+		.bottom-right {
+			grid-column: 3;
+			grid-row: 3;
+			background-color: rgb(115, 0, 255);
+		color: #000000;
+		}
+
+		/* High-contrast badge styling for the current level number */
+		.level-count {
+			color: rgb(0, 238, 255);
+			background-color: rgb(0, 0, 0);
+			padding: 0.25rem 1rem;
+		}
+
+		/* Shared button styling for #start-btn and #power-btn */
+		#start-btn,
+		#power-btn {
+			font-family: 'Balsamiq Sans', sans-serif;
+			margin-top: 30px;
+			padding: 10px;
+			font-size: 16px;
+			cursor: pointer;
+			background-color: #2ecc71;
+			color: #fff;
+			border: none;
+			outline: none;
+			border-radius: 5px;
+			transition: background-color 0.3s;
+		}
+
+		/* Darker green hover state for #start-btn and #power-btn */
+		#start-btn:hover,
+		#power-btn:hover {
+			background-color: #27ae60;
+		}
+
+		/* Grayed-out appearance when #start-btn or #power-btn is disabled */
+		#start-btn:disabled,
+		#power-btn:disabled {
+			background-color: #484a4b;
+			cursor: not-allowed;
+		}
