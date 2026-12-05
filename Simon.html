@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--The Head & Font UTF-8 encoding, responsive viewpoint scaling, page title including a stylesheet-->
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href=
+"https://fonts.googleapis.com/">
+	<link rel="preconnect" href=
+"https://fonts.gstatic.com/" crossorigin>
+	<link href=
+"https://fonts.googleapis.com//css2?family=Balsamiq+Sans&display=swap"
+		rel="stylesheet">
+	<title>Mount St Mary College 4 Pillars/Motive Memory Game</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<!--The Controls & Board-->
+<body>
+	<!--Title of the Game-->
+	<h1>4 Pillars/Motive/Mascot Game</h1>
+
+	<!--Strict Mode Toggle Control container-->
+	<div id="controls">
+		<label for="strict-mode">Strict Mode</label>
+		<input type="checkbox" id="strict-mode"
+			onchange="toggleStrictMode()">
+	</div>
+
+	<!--Six Button simon boards that represents the 4 Pillars and Our School Mascot Motto-->
+	<div id="simon-board">
+		<button type="button" class="simon-btn top-left"
+                    onclick="handleClick(this)"
+    data-color="1">Community</button>
+    <button type="button" class="simon-btn top-right"
+                    onclick="handleClick(this)"
+    data-color="2">Service</button>
+    <button type="button" class="simon-btn middle-left"
+                    onclick="handleClick(this)"
+    data-color="3">Study</button>
+	<button type="button" class="simon-btn middle-center"
+                    onclick="handleClick(this)"
+    data-color="7">Mack the Knight</button>
+    <button type="button" class="simon-btn middle-right"
+                    onclick="handleClick(this)"
+    data-color="4">Spiritually</button>
+    <button type="button" class="simon-btn bottom-left"
+                    onclick="handleClick(this)"
+    data-color="5">Doce Me</button>
+    <button type="button" class="simon-btn bottom-right"
+                    onclick="handleClick(this)"
+    data-color="6">veritatem</button>
+	</div>
+ <!--Current Level-->
+	<div id="level">
+		<span>Level: 
+			<span class="level-count">-</span>
+		</span>
+	</div>
+	<button type="button" id="power-btn" onclick="togglePower()">Start</button>
+
+	<!--Hidden pop-up modal overlay for game over, retry and a win message-->
+	<div id="popup-modal" style="display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7); align-items: center; justify-content: center; z-index: 1000;">
+		<div style="background: #00a6ff; color: #0f172a; padding: 20px; border-radius: 10px; max-width: 360px; width: 90%; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);">
+			<img id="popup-img" src="" alt="Pop-up image" style="max-width: 100%; max-height: 220px; border-radius: 8px; margin-bottom: 12px; display: block; margin-left: auto; margin-right: auto;">
+			<p id="popup-text" style="margin: 0 0 16px 0; font-size: 16px;"></p>
+			<button type="button" id="popup-close-btn" style="padding: 8px 18px; font-size: 15px; border: none; border-radius: 6px; background: #ff0000; color: #ffffff; cursor: pointer;">Ok</button>
+		</div>
+	</div>
+	
+	<!--Linked external Javascript File-->
+	<script src="script.js"></script>
+</body>
+
+</html>
